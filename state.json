@@ -48,14 +48,14 @@
       "since": "2026-01-04",
       "lt_trend": "down",
       "day": "2026-11-22",
-      "trend": "up"
+      "trend": "down"
     },
     "AVAXUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
       "day": "2026-11-22",
-      "trend": "up"
+      "trend": "down"
     },
     "LINKUSDT": {
       "signal": "avoid",
@@ -76,7 +76,7 @@
       "since": "2026-01-04",
       "lt_trend": "down",
       "day": "2026-11-22",
-      "trend": "up"
+      "trend": "down"
     },
     "TRXUSDT": {
       "signal": "watch",
