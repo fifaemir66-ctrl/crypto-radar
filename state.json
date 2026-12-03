@@ -142,7 +142,7 @@
       "since": "2026-11-13",
       "lt_trend": "down",
       "day": "2026-11-27",
-      "trend": "up"
+      "trend": "down"
     },
     "AMZN": {
       "signal": "ready",
@@ -259,6 +259,14 @@
   },
   "changes": [],
   "history": [
+    {
+      "time": "2026-12-03T18:02:20+00:00",
+      "symbol": null,
+      "market": "all",
+      "kind": "digest",
+      "title": "📊 ZoneHunter update · Thu 03 Dec",
+      "message": "Crypto: 0 up week · 1 value zone · 1 uptrend · 13 no uptrend\nStocks: 3 up week · 2 value zone · 7 uptrend · 8 no uptrend\n\nNo signal changes since the last update.\n\nPullbacks now:\n🟢 FTSE All-World ETF 165.00 · pullback + up week\n🟢 Palantir 183.84 · pullback + up week\n🟢 S&P 500 ETF (EU: CSPX/VUSA) 738.86 · pullback + up week\n🟡 Amazon 262.47 · in value zone\n🟡 Microsoft 476.54 · in value zone\n🟡 Speculative · NEAR 3.145 · in value zone\n\nYour monthly plan continues regardless of these signals. Educational, not advice."
+    },
     {
       "time": "2026-11-30T11:27:22+00:00",
       "symbol": null,
@@ -730,16 +738,8 @@
       "kind": "digest",
       "title": "📊 Daily digest: Crypto",
       "message": "0 buy · 2 get ready · 10 watch · 4 avoid\n🟡 XRP 1.40 · GET READY\n🟡 BNB 750.15 · GET READY"
-    },
-    {
-      "time": "2026-10-11T00:31:56+00:00",
-      "symbol": "BNBUSDT",
-      "market": "crypto",
-      "kind": "ready",
-      "title": "🟡 GET READY: BNB is in its buy zone",
-      "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 744.25–745.74. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 745.74, stop 733.09, target 780.64."
     }
   ],
   "pending_buys": [],
-  "last_digest": "2026-11-30"
+  "last_digest": "2026-12-03"
 }
