@@ -258,49 +258,16 @@
       "buy_alert_day": "2026-11-27"
     }
   },
-  "changes": [
-    {
-      "symbol": "SPY",
-      "name": "S&P 500 ETF (EU: CSPX/VUSA)",
-      "market": "stocks",
-      "day": "2026-12-11",
-      "from": "ready",
-      "to": "watch"
-    },
-    {
-      "symbol": "META",
-      "name": "Meta",
-      "market": "stocks",
-      "day": "2026-12-11",
-      "from": "avoid",
-      "to": "watch"
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "market": "stocks",
-      "day": "2026-12-11",
-      "from": "buy",
-      "to": "watch"
-    },
-    {
-      "symbol": "PLTR",
-      "name": "Palantir",
-      "market": "stocks",
-      "day": "2026-12-11",
-      "from": "buy",
-      "to": "watch"
-    },
-    {
-      "symbol": "VWRL.AS",
-      "name": "FTSE All-World ETF",
-      "market": "stocks",
-      "day": "2026-12-11",
-      "from": "buy",
-      "to": "ready"
-    }
-  ],
+  "changes": [],
   "history": [
+    {
+      "time": "2026-12-14T15:31:08+00:00",
+      "symbol": null,
+      "market": "all",
+      "kind": "digest",
+      "title": "📊 ZoneHunter update · Mon 14 Dec",
+      "message": "Crypto: 0 up week · 1 value zone · 0 uptrend · 14 no uptrend\nStocks: 1 up week · 4 value zone · 7 uptrend · 8 no uptrend\n\nChanged since the last update:\n🔵 S&P 500 ETF (EU: CSPX/VUSA): in value zone → uptrend\n🔵 Meta: no uptrend → uptrend\n🔵 AMD: pullback + up week → uptrend\n🔵 Palantir: pullback + up week → uptrend\n🟡 FTSE All-World ETF: pullback + up week → in value zone\n\nPullbacks now:\n🟢 Monolithic Power 1,361.2 · pullback + up week\n🟡 Amazon 252.39 · in value zone\n🟡 FTSE All-World ETF 159.46 · in value zone\n🟡 Apple 338.65 · in value zone\n🟡 Microsoft 439.91 · in value zone\n🟡 Speculative · NEAR 2.508 · in value zone\n\nYour monthly plan continues regardless of these signals. Educational, not advice."
+    },
     {
       "time": "2026-12-10T17:57:55+00:00",
       "symbol": null,
@@ -772,16 +739,8 @@
       "kind": "digest",
       "title": "📊 Daily digest: Crypto",
       "message": "1 buy · 4 get ready · 7 watch · 4 avoid\n🟢 Avalanche 10.98 · BUY SIGNAL\n🟡 Solana 111.35 · GET READY\n🟡 XRP 1.41 · GET READY\n🟡 BNB 754.24 · GET READY\n🟡 Cardano 0.2523 · GET READY"
-    },
-    {
-      "time": "2026-10-12T00:34:42+00:00",
-      "symbol": "AVAXUSDT",
-      "market": "crypto",
-      "kind": "buy",
-      "title": "🟢 BUY SIGNAL: Avalanche",
-      "message": "Uptrend, daily close in the buy zone with a trigger (strong green candle).\nBuy setup at the daily close. Entry ≈ 10.98, stop 10.58 (−3.6%), target 11.80 (+7.5%). Position €281 → max loss ≈ €10.\nStrength 100/100. Check the chart yourself."
     }
   ],
   "pending_buys": [],
-  "last_digest": "2026-12-10"
+  "last_digest": "2026-12-14"
 }
