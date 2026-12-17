@@ -239,7 +239,7 @@
       "since": "2026-10-02",
       "lt_trend": "down",
       "day": "2026-12-11",
-      "trend": "down"
+      "trend": "up"
     },
     "TSM": {
       "signal": "avoid",
