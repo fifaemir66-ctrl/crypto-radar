@@ -261,6 +261,14 @@
   "changes": [],
   "history": [
     {
+      "time": "2026-12-17T12:51:00+00:00",
+      "symbol": null,
+      "market": "all",
+      "kind": "digest",
+      "title": "📊 ZoneHunter update · Thu 17 Dec",
+      "message": "Crypto: 0 up week · 1 value zone · 0 uptrend · 14 no uptrend\nStocks: 1 up week · 4 value zone · 7 uptrend · 8 no uptrend\n\nNo signal changes since the last update.\n\nPullbacks now:\n🟢 Monolithic Power 1,382.7 · pullback + up week\n🟡 Amazon 250.29 · in value zone\n🟡 FTSE All-World ETF 156.22 · in value zone\n🟡 Apple 326.57 · in value zone\n🟡 Microsoft 422.29 · in value zone\n🟡 Speculative · NEAR 2.26 · in value zone\n\nYour monthly plan continues regardless of these signals. Educational, not advice."
+    },
+    {
       "time": "2026-12-14T15:31:08+00:00",
       "symbol": null,
       "market": "all",
@@ -731,16 +739,8 @@
       "kind": "ready",
       "title": "🟡 GET READY: S&P 500 ETF (SPY) is in its buy zone",
       "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 775.14–775.30. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 775.30, stop 755.00, target 779.37."
-    },
-    {
-      "time": "2026-10-12T00:34:42+00:00",
-      "symbol": null,
-      "market": "crypto",
-      "kind": "digest",
-      "title": "📊 Daily digest: Crypto",
-      "message": "1 buy · 4 get ready · 7 watch · 4 avoid\n🟢 Avalanche 10.98 · BUY SIGNAL\n🟡 Solana 111.35 · GET READY\n🟡 XRP 1.41 · GET READY\n🟡 BNB 754.24 · GET READY\n🟡 Cardano 0.2523 · GET READY"
     }
   ],
   "pending_buys": [],
-  "last_digest": "2026-12-14"
+  "last_digest": "2026-12-17"
 }
