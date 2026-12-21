@@ -5,84 +5,84 @@
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "ETHUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "SOLUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "XRPUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "BNBUSDT": {
       "signal": "avoid",
       "since": "2026-02-15",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "DOGEUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "ADAUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "AVAXUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "LINKUSDT": {
       "signal": "avoid",
       "since": "2026-11-15",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "DOTUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "LTCUSDT": {
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "TRXUSDT": {
       "signal": "avoid",
       "since": "2026-12-06",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down",
       "buy_alert_day": "2026-11-08"
     },
@@ -90,36 +90,36 @@
       "signal": "avoid",
       "since": "2026-01-04",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "NEARUSDT": {
-      "signal": "ready",
-      "since": "2026-11-15",
+      "signal": "watch",
+      "since": "2026-12-20",
       "lt_trend": "up",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "BCHUSDT": {
       "signal": "avoid",
       "since": "2026-04-05",
       "lt_trend": "down",
-      "day": "2026-12-13",
+      "day": "2026-12-20",
       "trend": "down"
     },
     "SPY": {
-      "signal": "watch",
-      "since": "2026-12-11",
+      "signal": "buy",
+      "since": "2026-12-18",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-11-13"
     },
     "QQQ": {
-      "signal": "watch",
-      "since": "2026-11-20",
+      "signal": "buy",
+      "since": "2026-12-18",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-11-13"
     },
@@ -127,28 +127,28 @@
       "signal": "ready",
       "since": "2026-12-04",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down"
     },
     "MSFT": {
-      "signal": "ready",
-      "since": "2026-11-20",
+      "signal": "buy",
+      "since": "2026-12-18",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "up"
     },
     "NVDA": {
       "signal": "avoid",
       "since": "2026-11-13",
       "lt_trend": "down",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down"
     },
     "AMZN": {
-      "signal": "ready",
-      "since": "2026-11-20",
+      "signal": "buy",
+      "since": "2026-12-18",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-11-06"
     },
@@ -156,14 +156,14 @@
       "signal": "avoid",
       "since": "2026-10-30",
       "lt_trend": "down",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down"
     },
     "META": {
       "signal": "watch",
       "since": "2026-12-11",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-11-13"
     },
@@ -171,14 +171,14 @@
       "signal": "avoid",
       "since": "2026-07-02",
       "lt_trend": "down",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "up"
     },
     "AMD": {
       "signal": "watch",
       "since": "2026-12-11",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-12-04"
     },
@@ -186,28 +186,28 @@
       "signal": "avoid",
       "since": "2026-01-02",
       "lt_trend": "down",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down"
     },
     "LLY": {
-      "signal": "watch",
-      "since": "2026-10-16",
+      "signal": "ready",
+      "since": "2026-12-18",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "up"
     },
     "ASML": {
       "signal": "avoid",
       "since": "2026-11-27",
       "lt_trend": "down",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down"
     },
     "PLTR": {
       "signal": "watch",
       "since": "2026-12-11",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "up",
       "buy_alert_day": "2026-11-13"
     },
@@ -215,50 +215,131 @@
       "signal": "avoid",
       "since": "2026-01-02",
       "lt_trend": "down",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down"
     },
     "MU": {
-      "signal": "watch",
-      "since": "2026-11-20",
+      "signal": "buy",
+      "since": "2026-12-18",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-11-13"
     },
     "MPWR": {
-      "signal": "buy",
-      "since": "2026-12-04",
+      "signal": "watch",
+      "since": "2026-12-18",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-11-13"
     },
     "AVGO": {
-      "signal": "avoid",
-      "since": "2026-10-02",
-      "lt_trend": "down",
-      "day": "2026-12-11",
+      "signal": "watch",
+      "since": "2026-12-18",
+      "lt_trend": "up",
+      "day": "2026-12-18",
       "trend": "up"
     },
     "TSM": {
       "signal": "avoid",
       "since": "2026-12-04",
       "lt_trend": "down",
-      "day": "2026-12-11",
+      "day": "2026-12-18",
       "trend": "down",
       "buy_alert_day": "2026-11-13"
     },
     "VWRL.AS": {
-      "signal": "ready",
-      "since": "2026-12-11",
+      "signal": "buy",
+      "since": "2026-12-17",
       "lt_trend": "up",
-      "day": "2026-12-11",
+      "day": "2026-12-17",
       "trend": "down",
       "buy_alert_day": "2026-11-27"
     }
   },
-  "changes": [],
+  "changes": [
+    {
+      "symbol": "NEARUSDT",
+      "name": "NEAR",
+      "market": "crypto",
+      "day": "2026-12-20",
+      "from": "ready",
+      "to": "watch"
+    },
+    {
+      "symbol": "SPY",
+      "name": "S&P 500 ETF (EU: CSPX/VUSA)",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "watch",
+      "to": "buy"
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Nasdaq 100 ETF (EU: CNDX/EQQQ)",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "watch",
+      "to": "buy"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "ready",
+      "to": "buy"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "ready",
+      "to": "buy"
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "watch",
+      "to": "ready"
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "watch",
+      "to": "buy"
+    },
+    {
+      "symbol": "MPWR",
+      "name": "Monolithic Power",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "buy",
+      "to": "watch"
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "market": "stocks",
+      "day": "2026-12-18",
+      "from": "avoid",
+      "to": "watch"
+    },
+    {
+      "symbol": "VWRL.AS",
+      "name": "FTSE All-World ETF",
+      "market": "stocks",
+      "day": "2026-12-17",
+      "from": "ready",
+      "to": "buy"
+    }
+  ],
   "history": [
     {
       "time": "2026-12-17T12:51:00+00:00",
@@ -741,6 +822,11 @@
       "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 775.14–775.30. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 775.30, stop 755.00, target 779.37."
     }
   ],
-  "pending_buys": [],
+  "pending_buys": [
+    {
+      "symbol": "MSFT",
+      "day": "2026-12-18"
+    }
+  ],
   "last_digest": "2026-12-17"
 }
