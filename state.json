@@ -135,7 +135,8 @@
       "since": "2026-12-18",
       "lt_trend": "up",
       "day": "2026-12-18",
-      "trend": "up"
+      "trend": "up",
+      "buy_alert_day": "2026-12-18"
     },
     "NVDA": {
       "signal": "avoid",
@@ -258,89 +259,24 @@
       "buy_alert_day": "2026-11-27"
     }
   },
-  "changes": [
-    {
-      "symbol": "NEARUSDT",
-      "name": "NEAR",
-      "market": "crypto",
-      "day": "2026-12-20",
-      "from": "ready",
-      "to": "watch"
-    },
-    {
-      "symbol": "SPY",
-      "name": "S&P 500 ETF (EU: CSPX/VUSA)",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "watch",
-      "to": "buy"
-    },
-    {
-      "symbol": "QQQ",
-      "name": "Nasdaq 100 ETF (EU: CNDX/EQQQ)",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "watch",
-      "to": "buy"
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "ready",
-      "to": "buy"
-    },
-    {
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "ready",
-      "to": "buy"
-    },
-    {
-      "symbol": "LLY",
-      "name": "Eli Lilly",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "watch",
-      "to": "ready"
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "watch",
-      "to": "buy"
-    },
-    {
-      "symbol": "MPWR",
-      "name": "Monolithic Power",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "buy",
-      "to": "watch"
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "market": "stocks",
-      "day": "2026-12-18",
-      "from": "avoid",
-      "to": "watch"
-    },
-    {
-      "symbol": "VWRL.AS",
-      "name": "FTSE All-World ETF",
-      "market": "stocks",
-      "day": "2026-12-17",
-      "from": "ready",
-      "to": "buy"
-    }
-  ],
+  "changes": [],
   "history": [
+    {
+      "time": "2026-12-21T14:56:19+00:00",
+      "symbol": null,
+      "market": "all",
+      "kind": "digest",
+      "title": "📊 ZoneHunter update · Mon 21 Dec",
+      "message": "Crypto: 0 up week · 0 value zone · 1 uptrend · 14 no uptrend\nStocks: 6 up week · 2 value zone · 5 uptrend · 7 no uptrend\n\nChanged since the last update:\n🔵 NEAR: in value zone → uptrend\n🟢 S&P 500 ETF (EU: CSPX/VUSA): uptrend → pullback + up week\n🟢 Nasdaq 100 ETF (EU: CNDX/EQQQ): uptrend → pullback + up week\n🟢 Microsoft: in value zone → pullback + up week\n🟢 Amazon: in value zone → pullback + up week\n🟡 Eli Lilly: uptrend → in value zone\n🟢 Micron: uptrend → pullback + up week\n🔵 Monolithic Power: pullback + up week → uptrend\n+2 more on the site\n\nPullbacks now:\n🟢 Amazon 264.38 · pullback + up week\n🟢 FTSE All-World ETF 160.24 · pullback + up week\n🟢 Micron 806.37 · pullback + up week\n🟢 S&P 500 ETF (EU: CSPX/VUSA) 727.39 · pullback + up week\n🟢 Nasdaq 100 ETF (EU: CNDX/EQQQ) 677.90 · pullback + up week\n🟢 Microsoft 452.15 · pullback + up week\n🟡 Apple 337.76 · in value zone\n🟡 Eli Lilly 1,315.0 · in value zone\n\nYour monthly plan continues regardless of these signals. Educational, not advice."
+    },
+    {
+      "time": "2026-12-21T14:56:19+00:00",
+      "symbol": "MSFT",
+      "market": "all",
+      "kind": "buy",
+      "title": "🟢 Pullback + up week: Microsoft",
+      "message": "🟢 Microsoft 452.15: Long-term uptrend, pulled back to the value zone and the week closed higher.\n\nIf you already planned to own these, this is a calmer moment to add part of your monthly amount. Historically this did not beat buying on a fixed date. Check the chart yourself."
+    },
     {
       "time": "2026-12-17T12:51:00+00:00",
       "symbol": null,
@@ -804,29 +740,8 @@
       "kind": "ready",
       "title": "🟡 GET READY: Tesla (TSLA) is in its buy zone",
       "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 374.33–377.34. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 377.34, stop 368.72, target 384.04."
-    },
-    {
-      "time": "2026-10-12T20:24:30+00:00",
-      "symbol": "AMZN",
-      "market": "stocks",
-      "kind": "ready",
-      "title": "🟡 GET READY: Amazon (AMZN) is in its buy zone",
-      "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 256.29–259.49. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 259.49, stop 252.44, target 263.70."
-    },
-    {
-      "time": "2026-10-12T20:24:30+00:00",
-      "symbol": "SPY",
-      "market": "stocks",
-      "kind": "ready",
-      "title": "🟡 GET READY: S&P 500 ETF (SPY) is in its buy zone",
-      "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 775.14–775.30. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 775.30, stop 755.00, target 779.37."
     }
   ],
-  "pending_buys": [
-    {
-      "symbol": "MSFT",
-      "day": "2026-12-18"
-    }
-  ],
-  "last_digest": "2026-12-17"
+  "pending_buys": [],
+  "last_digest": "2026-12-21"
 }
