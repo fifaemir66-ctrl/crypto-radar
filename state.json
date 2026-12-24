@@ -195,7 +195,7 @@
       "since": "2026-12-18",
       "lt_trend": "up",
       "day": "2026-12-18",
-      "trend": "up"
+      "trend": "down"
     },
     "ASML": {
       "signal": "avoid",
@@ -261,6 +261,14 @@
   },
   "changes": [],
   "history": [
+    {
+      "time": "2026-12-24T10:07:30+00:00",
+      "symbol": null,
+      "market": "all",
+      "kind": "digest",
+      "title": "📊 ZoneHunter update · Thu 24 Dec",
+      "message": "Crypto: 0 up week · 0 value zone · 1 uptrend · 14 no uptrend\nStocks: 6 up week · 2 value zone · 5 uptrend · 7 no uptrend\n\nNo signal changes since the last update.\n\nPullbacks now:\n🟢 Amazon 273.24 · pullback + up week\n🟢 FTSE All-World ETF 163.94 · pullback + up week\n🟢 Micron 771.03 · pullback + up week\n🟢 S&P 500 ETF (EU: CSPX/VUSA) 734.44 · pullback + up week\n🟢 Nasdaq 100 ETF (EU: CNDX/EQQQ) 677.26 · pullback + up week\n🟢 Microsoft 460.21 · pullback + up week\n🟡 Apple 342.43 · in value zone\n🟡 Eli Lilly 1,329.2 · in value zone\n\nYour monthly plan continues regardless of these signals. Educational, not advice."
+    },
     {
       "time": "2026-12-21T14:56:19+00:00",
       "symbol": null,
@@ -732,16 +740,8 @@
       "kind": "ready",
       "title": "🟡 GET READY: ASML (ASML) is in its buy zone",
       "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 1,744–1,746. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 1,746, stop 1,718, target 1,790."
-    },
-    {
-      "time": "2026-10-12T20:24:30+00:00",
-      "symbol": "TSLA",
-      "market": "stocks",
-      "kind": "ready",
-      "title": "🟡 GET READY: Tesla (TSLA) is in its buy zone",
-      "message": "In the buy zone, waiting for a trigger candle and a 2x risk/reward.\nPrice is in the buy zone 374.33–377.34. Wait for a daily close with a hammer, bullish engulfing or liquidity sweep. Then: entry ≈ 377.34, stop 368.72, target 384.04."
     }
   ],
   "pending_buys": [],
-  "last_digest": "2026-12-21"
+  "last_digest": "2026-12-24"
 }
