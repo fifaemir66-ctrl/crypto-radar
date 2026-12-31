@@ -180,7 +180,7 @@
       "since": "2026-12-24",
       "lt_trend": "up",
       "day": "2026-12-24",
-      "trend": "down",
+      "trend": "up",
       "buy_alert_day": "2026-12-04"
     },
     "NFLX": {
@@ -261,6 +261,14 @@
   },
   "changes": [],
   "history": [
+    {
+      "time": "2026-12-31T10:36:16+00:00",
+      "symbol": null,
+      "market": "all",
+      "kind": "digest",
+      "title": "📊 ZoneHunter update · Thu 31 Dec",
+      "message": "Crypto: 0 up week · 0 value zone · 1 uptrend · 14 no uptrend\nStocks: 4 up week · 3 value zone · 6 uptrend · 7 no uptrend\n\nNo signal changes since the last update.\n\nPullbacks now:\n🟢 FTSE All-World ETF 165.60 · pullback + up week\n🟢 S&P 500 ETF (EU: CSPX/VUSA) 729.61 · pullback + up week\n🟢 Nasdaq 100 ETF (EU: CNDX/EQQQ) 669.63 · pullback + up week\n🟢 Microsoft 462.17 · pullback + up week\n🟡 Apple 339.98 · in value zone\n🟡 AMD 473.05 · in value zone\n🟡 Eli Lilly 1,339.2 · in value zone\n\nYour monthly plan continues regardless of these signals. Educational, not advice."
+    },
     {
       "time": "2026-12-28T06:02:47+00:00",
       "symbol": null,
@@ -732,16 +740,8 @@
       "kind": "avoid",
       "title": "🔴 AVOID: Ethereum lost its uptrend",
       "message": "No clear trend: the strategy only buys in uptrends.\nStay out. Re-check when price makes a higher low and closes above the EMA 50 (2,501)."
-    },
-    {
-      "time": "2026-10-12T20:24:30+00:00",
-      "symbol": null,
-      "market": "stocks",
-      "kind": "digest",
-      "title": "📊 Daily digest: Stocks",
-      "message": "0 buy · 7 get ready · 5 watch · 2 avoid\n🟡 S&P 500 ETF 778.10 · GET READY\n🟡 Nasdaq 100 ETF 746.04 · GET READY\n🟡 Nvidia 226.32 · GET READY\n🟡 Amazon 259.53 · GET READY\n🟡 Alphabet 352.72 · GET READY\n🟡 Tesla 378.03 · GET READY\n🟡 ASML 1,750 · GET READY"
     }
   ],
   "pending_buys": [],
-  "last_digest": "2026-12-28"
+  "last_digest": "2026-12-31"
 }
